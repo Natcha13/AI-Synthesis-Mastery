@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 1: AI Synthesis Mastery - Premium Interactive Slides</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Sarabun', 'sans-serif'],
+                        poppins: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            DEFAULT: '#1a2a4e',
+                            light: '#2d3f66',
+                            dark: '#0f1a30',
+                        },
+                        gold: {
+                            DEFAULT: '#c5a059',
+                            light: '#d9bb7f',
+                            dark: '#aa823a',
+                        },
+                        warmCream: '#fffaf1',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .slide-transition { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+        .slide-hidden { opacity: 0; transform: scale(0.97) translateY(8px); pointer-events: none; position: absolute; visibility: hidden; }
+        .slide-active { opacity: 1; transform: scale(1) translateY(0); pointer-events: auto; position: relative; visibility: visible; }
+        
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; height: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: rgba(26, 42, 78, 0.1); border-radius: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #c5a059; border-radius: 4px; }
+    </style>
+</head>
+<body class="bg-slate-100 min-h-screen flex flex-col justify-between font-sans text-slate-800 relative">
+
+    <header class="bg-navy text-white px-6 py-4 shadow-md flex justify-between items-center z-10">
+        <div class="flex items-center gap-3">
+            <div class="bg-gold text-navy font-bold px-3 py-1 rounded text-xs tracking-wider font-poppins">MODULE 1</div>
+            <h1 class="text-sm md:text-base font-bold tracking-wide">AI Synthesis Mastery</h1>
+        </div>
+        <div class="flex items-center gap-3 text-xs md:text-sm">
+            <a href="https://docs.google.com/spreadsheets/d/1vNusxKk0AVWDmfhbR7gG4hflgaOyFjRzngHKG0qGvfg/edit?usp=sharing" target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-3 py-1.5 rounded-lg transition-all flex items-center gap-2 shadow-sm border border-emerald-500/50">
+                <i class="fa-brands fa-google-drive animate-pulse"></i> <span class="hidden md:inline">Google Sheets : CONNECTED</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="flex-grow flex flex-col xl:flex-row p-4 lg:p-6 gap-6 items-stretch justify-center max-w-[1600px] w-full mx-auto relative">
+        
+        <!-- Left Side: Interactive Presentation Stage -->
+        <div class="flex-grow flex flex-col justify-between bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-200 min-h-[550px] lg:min-h-[660px] relative">
+            
+            <div class="relative flex-grow flex items-center justify-center bg-warmCream p-6 md:p-8 overflow-y-auto custom-scrollbar">
+                
+                <!-- SLIDE 1 -->
+                <div id="m1-slide-1" class="slide-transition slide-active w-full h-full flex flex-col justify-between">
+                    <div class="text-center my-auto">
+                        <span class="text-xs font-bold tracking-widest text-gold block font-poppins mb-2">MODULE 1</span>
+                        <h2 class="text-4xl md:text-5xl font-bold text-navy mb-4 leading-tight">AI Synthesis Mastery</h2>
+                        <h3 class="text-xl md:text-2xl text-gold font-semibold mb-6">กลั่นกรองเนื้อหาและวิเคราะห์ด้วย AI</h3>
+                        <div class="max-w-2xl mx-auto bg-white p-5 rounded-2xl shadow-sm border border-slate-100 text-slate-600 text-sm md:text-base">
+                            <p class="font-bold text-navy mb-2"><i class="fa-solid fa-graduation-cap text-gold mr-2"></i>เป้าหมายการเรียนรู้ในโมดูลนี้:</p>
+                            <ul class="text-left space-y-2 text-sm pl-4 list-disc">
+                                <li>ฝึกทักษะ <strong>"สลัดน้ำคัดเนื้อ"</strong> สยบกองข้อมูลดิบด้วยสูตร Advanced Prompt Engineering </li>
+                                <li>สั่งการ AI เปลี่ยนข้อมูลดิบให้กลายเป็นกรอบแนวคิดธุรกิจ (Business Frameworks) พร้อมพรีเซนต์ทันที</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-center text-xs text-slate-400 border-t border-slate-200/60 pt-4 mt-6">
+                        <span>OCEAN LIFE</span>
+                        <span>สไลด์ 1 / 6</span>
+                    </div>
+                </div>
+
+                <!-- SLIDE 2 -->
+                <div id="m1-slide-2" class="slide-transition slide-hidden w-full h-full flex flex-col justify-between">
+                    <div>
+                        <div class="border-l-8 border-gold pl-4 mb-3">
+                            <span class="text-xs font-bold tracking-widest text-gold block font-poppins mb-0.5">TOPIC 1: SUMMARY SPECTRUM</span>
+                            <h2 class="text-2xl md:text-3xl font-bold text-navy">Multi-Length Summary Prompt</h2>
+                        </div>
+                        <p class="text-slate-600 text-sm">สั่งการ AI ให้ประมวลผล Google Sheets แสดงผลสรุป 3 ระยะ (สั้น-กลาง-ยาว) ในคำสั่งเดียว</p>
+                    </div>
+
+                    <div class="my-auto py-2">
+                        <div class="bg-white border border-slate-200 rounded-xl p-4 shadow-sm">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-xs font-bold text-navy bg-slate-100 px-3 py-1 rounded-full"><i class="fa-solid fa-terminal mr-1.5"></i>คำสั่งสำหรับคัดลอก (Copyable Prompt)</span>
+                                <button onclick="copyPrompt('slide2-prompt')" class="text-xs text-gold hover:text-gold-dark font-bold flex items-center gap-1">
+                                    <i class="fa-regular fa-copy"></i> คัดลอกไปใช้
+                                </button>
+                            </div>
+                            <textarea id="slide2-prompt" readonly class="w-full h-44 bg-slate-50 border border-slate-100 rounded-lg p-3 text-xs md:text-sm font-mono leading-relaxed resize-none text-slate-700 select-all">"จงวิเคราะห์ข้อมูลพอร์ตประกันภัยจากไฟล์ที่แนบมานี้ และสรุปผลลัพธ์เป็น 3 ระดับความลึก ภายในคำสั่งเดียวดังนี้:
+1) Executive Headline (สั้น): สรุปพาดหัวภาพรวมความสัมพันธ์ระหว่าง Income Level และ Coverage Amount ใน 1 ประโยค
+2) Core Key Insights (กลาง): สรุปเป็น Bullet Points 3 ข้อ เจาะลึกความคุ้มทุนของกลุ่ม Premium Amount 
+3) Detailed Contextual Summary (ยาว): เจาะลึกความสัมพันธ์สถิติแยกตามรูปแบบ Policy Type"</textarea>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center text-xs text-slate-400 border-t border-slate-200/60 pt-4">
+                        <span>OCEAN LIFE</span>
+                        <span>สไลด์ 2 / 6</span>
+                    </div>
+                </div>
+
+                <!-- SLIDE 3 -->
+                <div id="m1-slide-3" class="slide-transition slide-hidden w-full h-full flex flex-col justify-between">
+                    <div>
+                        <div class="border-l-8 border-gold pl-4 mb-2">
+                            <span class="text-xs font-bold tracking-widest text-gold block font-poppins mb-0.5">TOPIC 2: FORMULA THEORY</span>
+                            <h2 class="text-2xl md:text-3xl font-bold text-navy">Advanced Prompt Engineering Formula</h2>
+                        </div>
+                        <p class="text-slate-600 text-xs md:text-sm">สูตรคำสั่งทองคำ 5 องค์ประกอบสากลเพื่อควบคุมทิศทาง AI ให้อ่านข้อมูลได้แม่นยำ</p>
+                    </div>
+
+                    <div class="grid grid-cols-2 md:grid-cols-5 gap-4 my-auto py-4 text-center">
+                        <div class="bg-gradient-to-b from-white to-slate-50 border border-slate-200 rounded-2xl p-4 shadow-md hover:shadow-lg transition-all flex flex-col items-center relative overflow-hidden group">
+                            <div class="absolute top-0 left-0 w-full h-1 bg-gold group-hover:bg-gold-dark transition-colors"></div>
+                            <div class="w-10 h-10 bg-navy/5 text-navy rounded-full flex items-center justify-center text-lg mb-2 group-hover:scale-110 transition-transform"><i class="fa-solid fa-user-tie"></i></div>
+                            <h4 class="font-bold text-navy text-sm font-poppins">Role</h4>
+                            <span class="inline-block bg-slate-200/60 text-slate-700 font-semibold px-2 py-0.5 rounded-full text-[10px] my-1">บทบาท</span>
+                            <p class="text-[11px] text-slate-500 leading-tight">สวมบทบาทผู้เชี่ยวชาญเพื่อคุมมุมมองภาษาของ AI</p>
+                        </div>
+                        <div class="bg-gradient-to-b from-white to-slate-50 border border-slate-200 rounded-2xl p-4 shadow-md hover:shadow-lg transition-all flex flex-col items-center relative overflow-hidden group">
+                            <div class="absolute top-0 left-0 w-full h-1 bg-gold group-hover:bg-gold-dark transition-colors"></div>
+                            <div class="w-10 h-10 bg-navy/5 text-navy rounded-full flex items-center justify-center text-lg mb-2 group-hover:scale-110 transition-transform"><i class="fa-solid fa-crosshairs"></i></div>
+                            <h4 class="font-bold text-navy text-sm font-poppins">Context</h4>
+                            <span class="inline-block bg-slate-200/60 text-slate-700 font-semibold px-2 py-0.5 rounded-full text-[10px] my-1">บริบท</span>
+                            <p class="text-[11px] text-slate-500 leading-tight">อธิบายเป้าหมายธุรกิจและสถานการณ์แวดล้อม</p>
+                        </div>
+                        <div class="bg-gradient-to-b from-white to-slate-50 border border-slate-200 rounded-2xl p-4 shadow-md hover:shadow-lg transition-all flex flex-col items-center relative overflow-hidden group">
+                            <div class="absolute top-0 left-0 w-full h-1 bg-gold group-hover:bg-gold-dark transition-colors"></div>
+                            <div class="w-10 h-10 bg-navy/5 text-navy rounded-full flex items-center justify-center text-lg mb-2 group-hover:scale-110 transition-transform"><i class="fa-solid fa-database"></i></div>
+                            <h4 class="font-bold text-navy text-sm font-poppins">Source</h4>
+                            <span class="inline-block bg-slate-200/60 text-slate-700 font-semibold px-2 py-0.5 rounded-full text-[10px] my-1">ข้อมูลนำเข้า</span>
+                            <p class="text-[11px] text-slate-500 leading-tight">ระบุข้อมูลอ้างอิง เพื่อบล็อกไม่ให้ AI มโนคำตอบ</p>
+                        </div>
+                        <div class="bg-gradient-to-b from-white to-slate-50 border border-slate-200 rounded-2xl p-4 shadow-md hover:shadow-lg transition-all flex flex-col items-center relative overflow-hidden group">
+                            <div class="absolute top-0 left-0 w-full h-1 bg-gold group-hover:bg-gold-dark transition-colors"></div>
+                            <div class="w-10 h-10 bg-navy/5 text-navy rounded-full flex items-center justify-center text-lg mb-2 group-hover:scale-110 transition-transform"><i class="fa-solid fa-shield-halved"></i></div>
+                            <h4 class="font-bold text-navy text-sm font-poppins">Constraint</h4>
+                            <span class="inline-block bg-slate-200/60 text-slate-700 font-semibold px-2 py-0.5 rounded-full text-[10px] my-1">ข้อจำกัด</span>
+                            <p class="text-[11px] text-slate-500 leading-tight">ตีกรอบเงื่อนไข บังคับความยาว หรือขจัดภาษาเชิงอารมณ์</p>
+                        </div>
+                        <div class="bg-gradient-to-b from-white to-slate-50 border border-slate-200 rounded-2xl p-4 shadow-md hover:shadow-lg transition-all flex flex-col items-center relative overflow-hidden group">
+                            <div class="absolute top-0 left-0 w-full h-1 bg-gold group-hover:bg-gold-dark transition-colors"></div>
+                            <div class="w-10 h-10 bg-navy/5 text-navy rounded-full flex items-center justify-center text-lg mb-2 group-hover:scale-110 transition-transform"><i class="fa-solid fa-file-export"></i></div>
+                            <h4 class="font-bold text-navy text-sm font-poppins">Output</h4>
+                            <span class="inline-block bg-slate-200/60 text-slate-700 font-semibold px-2 py-0.5 rounded-full text-[10px] my-1">รูปแบบ</span>
+                            <p class="text-[11px] text-slate-500 leading-tight">ระบุเลย์เอาต์ที่ต้องการ เช่น ตารางสถิติ หรือ SWOT</p>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center text-xs text-slate-400 border-t border-slate-200/60 pt-4">
+                        <span>OCEAN LIFE</span>
+                        <span>สไลด์ 3 / 6</span>
+                    </div>
+                </div>
+
+                <!-- SLIDE 4 -->
+                <div id="m1-slide-4" class="slide-transition slide-hidden w-full h-full flex flex-col justify-between">
+                    <div>
+                        <div class="border-l-8 border-gold pl-4 mb-1">
+                            <span class="text-xs font-bold tracking-widest text-gold block font-poppins mb-0.5">TOPIC 3: PROMPT BUILDER</span>
+                            <h2 class="text-2xl md:text-3xl font-bold text-navy">Interactive Prompt Builder (5 Elements)</h2>
+                        </div>
+                        <p class="text-slate-600 text-[11px] md:text-xs">ฝึกประกอบร่างคำสั่งสดตามสูตรทองคำ เพื่อสกัด Insights จากลิงก์ Sheets โดยเฉพาะ</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-3 my-auto py-1 text-xs h-full max-h-[380px]">
+                        <div class="lg:col-span-6 bg-white border border-slate-200 rounded-xl p-3 flex flex-col gap-2 overflow-y-auto custom-scrollbar">
+                            <div>
+                                <label class="block font-bold text-navy mb-0.5 text-[11px]">1. สวมบทบาท (Role)</label>
+                                <select id="pb-role" onchange="buildPrompt()" class="w-full bg-slate-50 border border-slate-200 rounded p-1 focus:border-gold outline-none text-xs">
+                                    <option value="นักวิเคราะห์ข้อมูลระดับอาวุโส (Senior Data Analyst)" selected>นักวิเคราะห์ข้อมูลระดับอาวุโส (Senior Data Analyst)</option>
+                                    <option value="ผู้จัดการฝ่ายขาย (Sales Manager)">ผู้จัดการฝ่ายขาย (Sales Manager)</option>
+                                    <option value="ที่ปรึกษาทางการเงิน (Financial Advisor)">ที่ปรึกษาทางการเงิน (Financial Advisor)</option>
+                                    <option value="นักการตลาดเชิงกลยุทธ์ (Strategic Marketer)">นักการตลาดเชิงกลยุทธ์ (Strategic Marketer)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block font-bold text-navy mb-0.5 text-[11px]">2. บริบทธุรกิจ (Context)</label>
+                                <select id="pb-context" onchange="buildPrompt()" class="w-full bg-slate-50 border border-slate-200 rounded p-1 focus:border-gold outline-none text-xs">
+                                    <option value="วิเคราะห์ความคุ้มทุนของกลุ่มลูกค้าที่ถือแผนประกันกลุ่ม (Group Policy) จากข้อมูลล่าสุด" selected>สแกนสัดส่วนความคุ้มทุนของแผนประกันกลุ่ม (Group)</option>
+                                    <option value="ค้นหาลักษณะร่วมของกลุ่มลูกค้าที่มีฐาน Income Level เกิน 100,000 บาท เพื่อทำแคมเปญอัปเซลล์">หากลุ่มเป้าหมายระดับ VIP (Income > 100k)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block font-bold text-navy mb-0.5 text-[11px]">3. ข้อมูลนำเข้า (Source Data)</label>
+                                <select id="pb-source" onchange="buildPrompt()" class="w-full bg-slate-50 border border-slate-200 rounded p-1 focus:border-gold outline-none text-xs">
+                                    <option value="ไฟล์ข้อมูลอ้างอิงที่แนบมานี้" selected>ไฟล์ข้อมูลอ้างอิง (Google Sheet)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block font-bold text-navy mb-0.5 text-[11px]">4. ข้อจำกัด (Constraint)</label>
+                                <select id="pb-constraint" onchange="buildPrompt()" class="w-full bg-slate-50 border border-slate-200 rounded p-1 focus:border-gold outline-none text-xs">
+                                    <option value="วิเคราะห์สกัดจากตัวเลขเมทริกซ์ใน Sheets เท่านั้น ห้ามจินตนาการเพิ่มเติม และปัดเศษตัวเลขเป็นจำนวนเต็มเสนอเสมอ" selected>ยึดสถิติใน Sheets เท่านั้น + ปัดเศษเป็นจำนวนเต็ม</option>
+                                    <option value="จำกัดเนื้อหาสรุปทั้งหมดให้อยู่ภายใน 1 หน้ากระดาษ A4 เท่านั้น">จำกัดความยาวเนื้อหา 1 หน้า A4</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block font-bold text-navy mb-0.5 text-[11px]">5. รูปแบบผลลัพธ์ (Output Format)</label>
+                                <select id="pb-output" onchange="buildPrompt()" class="w-full bg-slate-50 border border-slate-200 rounded p-1 focus:border-gold outline-none text-xs">
+                                    <option value="ตารางแบ่งกลุ่มพฤติกรรมลูกค้า (Customer Segmentation Table) พร้อม Action Plan" selected>ตาราง Segmentation + Action Plan</option>
+                                    <option value="โครงสร้างรายงานด่วนตามหลัก 5W1H (Who, What, Where, When, Why, How)">โครงสร้างรายงาน 5W1H</option>
+                                    <option value="สรุป Executive Summary ความยาว 1 หน้ากระดาษ">Executive Summary 1 หน้ากระดาษ</option>
+                                    <option value="สรุปข้อมูลแบบ Bullet Points สั้นๆ เพื่อนำไปทำสไลด์นำเสนอ">Bullet Points สำหรับทำสไลด์</option>
+                                    <option value="แผนภาพตารางวิเคราะห์ SWOT Analysis เชิงลึก">ตารางวิเคราะห์ SWOT Analysis</option>
+                                    <option value="แผนภาพแสดง Customer Journey">แผนภาพ Customer Journey</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Real-time Rendered prompt -->
+                        <div class="lg:col-span-6 bg-slate-900 text-slate-200 rounded-xl p-4 flex flex-col shadow-inner relative">
+                            <div class="flex justify-between items-center mb-1">
+                                <span class="text-xs font-bold text-gold font-poppins"><i class="fa-solid fa-wand-magic-sparkles mr-1"></i> LIVE FORMULA PROMPT</span>
+                                <button onclick="copyPrompt('pb-generated-code')" class="text-xs bg-slate-700 hover:bg-slate-600 px-2 py-0.5 rounded text-white font-bold transition-all"><i class="fa-regular fa-copy"></i> คัดลอก</button>
+                            </div>
+                            <hr class="border-slate-800 mb-2">
+                            <div class="flex-grow overflow-y-auto custom-scrollbar pr-1">
+                                <div id="pb-generated-code" class="font-mono text-[11px] text-slate-300 leading-relaxed whitespace-pre-wrap select-all"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center text-xs text-slate-400 border-t border-slate-200/60 pt-4 mt-1">
+                        <span>OCEAN LIFE</span>
+                        <span>สไลด์ 4 / 6</span>
+                    </div>
+                </div>
+
+                <!-- SLIDE 5 -->
+                <div id="m1-slide-5" class="slide-transition slide-hidden w-full h-full flex flex-col justify-between">
+                    <div>
+                        <div class="border-l-8 border-gold pl-4 mb-2">
+                            <span class="text-xs font-bold tracking-widest text-gold block font-poppins mb-0.5">TOPIC 4: PERSPECTIVE PERSONA</span>
+                            <h2 class="text-2xl md:text-3xl font-bold text-navy">Persona Role-play: 7 ตำแหน่งผู้เชี่ยวชาญ + 1 Custom</h2>
+                        </div>
+                        <p class="text-slate-600 text-xs md:text-sm">การสวมบทบาท AI ที่ต่างกัน จะดึง Insights จาก Google Sheets ออกมาได้ต่างมิติกันสิ้นเชิง <span class="font-bold text-navy">(คลิกการ์ดเพื่อดูคำสั่ง)</span></p>
+                    </div>
+
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 my-auto py-2 text-xs">
+                        <div onclick="selectPersonaCard('actuary')" id="pcard-actuary" class="bg-white border-t-4 border-slate-300 rounded-xl p-3 cursor-pointer transition-all hover:shadow-md h-full flex flex-col">
+                            <span class="font-bold text-navy text-[11px]"><i class="fa-solid fa-calculator text-sky-500 mr-1"></i>Actuary</span>
+                            <p class="text-[10px] text-slate-500 my-1">โฟกัส: สถิติชั้นอายุ ตารางมรณกรรม โครงสร้างเบี้ย Risk Profile</p>
+                            <div id="pcard-actuary-insight" class="hidden text-[10px] bg-slate-50 p-1.5 rounded border border-slate-200 text-navy mt-auto">
+                                <span class="font-bold text-sky-600">สกัดออกมา:</span> "โมเดลเบี้ย Premium สมดุลกับความคุ้มครอง Coverage ของแต่ละช่วงอายุได้ดี"
+                            </div>
+                        </div>
+                        <div onclick="selectPersonaCard('uw')" id="pcard-uw" class="bg-white border-t-4 border-slate-300 rounded-xl p-3 cursor-pointer transition-all hover:shadow-md h-full flex flex-col">
+                            <span class="font-bold text-navy text-[11px]"><i class="fa-solid fa-user-shield text-amber-500 mr-1"></i>Underwriter</span>
+                            <p class="text-[10px] text-slate-500 my-1">โฟกัส: เกณฑ์พิจารณาอนุมัติเทียบกับระดับรายได้ (Income Level)</p>
+                            <div id="pcard-uw-insight" class="hidden text-[10px] bg-slate-50 p-1.5 rounded border border-slate-200 text-navy mt-auto">
+                                <span class="font-bold text-amber-600">สกัดออกมา:</span> "สแกนสัดส่วน Coverage Amount ไม่ให้สูงล้นเกินฐานรายได้ Income"
+                            </div>
+                        </div>
+                        <div onclick="selectPersonaCard('claims')" id="pcard-claims" class="bg-white border-t-4 border-slate-300 rounded-xl p-3 cursor-pointer transition-all hover:shadow-md h-full flex flex-col">
+                            <span class="font-bold text-navy text-[11px]"><i class="fa-solid fa-file-medical text-rose-500 mr-1"></i>Claims Specialist</span>
+                            <p class="text-[10px] text-slate-500 my-1">โฟกัส: ความถี่ในการเคลมและเคสฉ้อฉล</p>
+                            <div id="pcard-claims-insight" class="hidden text-[10px] bg-slate-50 p-1.5 rounded border border-slate-200 text-navy mt-auto">
+                                <span class="font-bold text-rose-600">สกัดออกมา:</span> "คัดแยกพอร์ตธุรกรรมที่มีความเสี่ยง Claim ผิดปกติตามช่วงอายุ"
+                            </div>
+                        </div>
+                        <div onclick="selectPersonaCard('agency')" id="pcard-agency" class="bg-white border-t-4 border-slate-300 rounded-xl p-3 cursor-pointer transition-all hover:shadow-md h-full flex flex-col">
+                            <span class="font-bold text-navy text-[11px]"><i class="fa-solid fa-users-gear text-purple-500 mr-1"></i>Agency Manager</span>
+                            <p class="text-[10px] text-slate-500 my-1">โฟกัส: ผลงานทีมตัวแทน การเจาะตลาดกลุ่ม Policy Type ใหม่</p>
+                            <div id="pcard-agency-insight" class="hidden text-[10px] bg-slate-50 p-1.5 rounded border border-slate-200 text-navy mt-auto">
+                                <span class="font-bold text-purple-600">สกัดออกมา:</span> "ผลักดันตัวแทนเจาะกลุ่มลูกค้า VIP ทุนประกันเกิน 500,000 บาท"
+                            </div>
+                        </div>
+                        <div onclick="selectPersonaCard('retention')" id="pcard-retention" class="bg-white border-t-4 border-slate-300 rounded-xl p-3 cursor-pointer transition-all hover:shadow-md h-full flex flex-col">
+                            <span class="font-bold text-navy text-[11px]"><i class="fa-solid fa-handshake-angle text-teal-500 mr-1"></i>Retention Exec</span>
+                            <p class="text-[10px] text-slate-500 my-1">โฟกัส: ระยะเวลาการถือครองและป้องกันการขาดอายุ</p>
+                            <div id="pcard-retention-insight" class="hidden text-[10px] bg-slate-50 p-1.5 rounded border border-slate-200 text-navy mt-auto">
+                                <span class="font-bold text-teal-600">สกัดออกมา:</span> "มอนิเตอร์สถานะลูกค้าเพื่อลดความเสี่ยงเบี้ยค้างชำระ"
+                            </div>
+                        </div>
+                        <div onclick="selectPersonaCard('cmo')" id="pcard-cmo" class="bg-white border-t-4 border-slate-300 rounded-xl p-3 cursor-pointer transition-all hover:shadow-md h-full flex flex-col">
+                            <span class="font-bold text-navy text-[11px]"><i class="fa-solid fa-bullhorn text-emerald-500 mr-1"></i>CMO</span>
+                            <p class="text-[10px] text-slate-500 my-1">โฟกัส: ภาพลักษณ์ผลิตภัณฑ์ โปรโมชั่น และพฤติกรรมลูกค้า</p>
+                            <div id="pcard-cmo-insight" class="hidden text-[10px] bg-slate-50 p-1.5 rounded border border-slate-200 text-navy mt-auto">
+                                <span class="font-bold text-emerald-600">สกัดออกมา:</span> "ออกแคมเปญเจาะกลุ่มลูกค้าโปรไฟล์ระดับรายได้เกิน 100k"
+                            </div>
+                        </div>
+                        <div onclick="selectPersonaCard('cfo')" id="pcard-cfo" class="bg-white border-t-4 border-slate-300 rounded-xl p-3 cursor-pointer transition-all hover:shadow-md h-full flex flex-col">
+                            <span class="font-bold text-navy text-[11px]"><i class="fa-solid fa-money-bill-trend-up text-indigo-500 mr-1"></i>CFO</span>
+                            <p class="text-[10px] text-slate-500 my-1">โฟกัส: กระแสเงินสดรวม ยอดเก็บ Premium Amount ทรงความมั่นคง</p>
+                            <div id="pcard-cfo-insight" class="hidden text-[10px] bg-slate-50 p-1.5 rounded border border-slate-200 text-navy mt-auto">
+                                <span class="font-bold text-indigo-600">สกัดออกมา:</span> "ประเมินเสถียรภาพรายรับเบี้ยรวมเทียบกับงบประมาณบริษัท"
+                            </div>
+                        </div>
+                        <div onclick="selectPersonaCard('custom')" id="pcard-custom" class="bg-slate-100 border-2 border-dashed border-slate-300 rounded-xl p-2.5 cursor-pointer transition-all hover:bg-slate-50 hover:border-gold h-full flex flex-col justify-center items-center">
+                            <i class="fa-solid fa-user-plus text-slate-400 text-base mb-1"></i>
+                            <div class="w-full space-y-1 mb-1">
+                                <input type="text" id="custom-role-input" onclick="event.stopPropagation()" oninput="updateCustomInsight()" placeholder="พิมพ์บทบาท..." class="w-full text-[10px] p-1 border border-slate-300 rounded focus:border-gold outline-none text-center bg-white">
+                                <input type="text" id="custom-focus-input" onclick="event.stopPropagation()" oninput="updateCustomInsight()" placeholder="โฟกัสเรื่อง..." class="w-full text-[10px] p-1 border border-slate-300 rounded focus:border-gold outline-none text-center bg-white">
+                            </div>
+                            <div id="pcard-custom-insight" class="hidden text-[10px] bg-white w-full p-1.5 rounded border border-slate-200 text-navy leading-relaxed mt-1">
+                                <span class="font-bold text-slate-600">สวมสายตามองพอร์ตตามใจคุณ...</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center text-xs text-slate-400 border-t border-slate-200/60 pt-4">
+                        <span>OCEAN LIFE</span>
+                        <span>สไลด์ 5 / 6</span>
+                    </div>
+                </div>
+
+                <!-- SLIDE 6 -->
+                <div id="m1-slide-6" class="slide-transition slide-hidden w-full h-full flex flex-col justify-between">
+                    <div>
+                        <div class="border-l-8 border-gold pl-4 mb-2">
+                            <span class="text-xs font-bold tracking-widest text-gold block font-poppins mb-0.5">TOPIC 5: BUSINESS FRAMEWORKS</span>
+                            <h2 class="text-2xl md:text-3xl font-bold text-navy">Business Framework Transformation</h2>
+                        </div>
+                        <p class="text-slate-600 text-xs md:text-sm">สั่งการ AI แปลงพอร์ตข้อมูลให้ออกมาจัดกลุ่มเป็นแนวคิดธุรกิจ <span class="text-navy font-bold">(คลิกเลือกกล่องเพื่อปรับเปลี่ยนคำสั่งใน PROMPT LAB)</span></p>
+                    </div>
+
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 my-auto py-2 text-xs">
+                        <div onclick="selectFramework('swot')" id="fw-swot" class="bg-white rounded-xl p-3 border border-slate-200 text-center shadow-sm cursor-pointer hover:border-gold transition-all border-2 border-solid border-gold bg-gold/5">
+                            <h4 class="font-bold text-navy text-xs mb-0.5">SWOT Analysis</h4>
+                            <p class="text-slate-500 text-[10px] leading-tight">วิเคราะห์จุดแข็ง อ่อน โอกาส อุปสรรค</p>
+                        </div>
+                        <div onclick="selectFramework('5w1h')" id="fw-5w1h" class="bg-white rounded-xl p-3 border border-slate-200 text-center shadow-sm cursor-pointer hover:border-gold transition-all border-2">
+                            <h4 class="font-bold text-navy text-xs mb-0.5">5W1H</h4>
+                            <p class="text-slate-500 text-[10px] leading-tight">ใคร ทำอะไร ที่ไหน เมื่อไหร่ ทำไม อย่างไร</p>
+                        </div>
+                        <div onclick="selectFramework('bcg')" id="fw-bcg" class="bg-white rounded-xl p-3 border border-slate-200 text-center shadow-sm cursor-pointer hover:border-gold transition-all border-2">
+                            <h4 class="font-bold text-navy text-xs mb-0.5">BCG Matrix</h4>
+                            <p class="text-slate-500 text-[10px] leading-tight">จัดกลุ่มแผนเป็น Star, Cash Cow, Dog</p>
+                        </div>
+                        <div onclick="selectFramework('bmc')" id="fw-bmc" class="bg-white rounded-xl p-3 border border-slate-200 text-center shadow-sm cursor-pointer hover:border-gold transition-all border-2">
+                            <h4 class="font-bold text-navy text-xs mb-0.5">BMC Canvas</h4>
+                            <p class="text-slate-500 text-[10px] leading-tight">วิเคราะห์โมเดลธุรกิจผ่าน 9 ช่อง</p>
+                        </div>
+                        <div onclick="selectFramework('aida')" id="fw-aida" class="bg-white rounded-xl p-3 border border-slate-200 text-center shadow-sm cursor-pointer hover:border-gold transition-all border-2">
+                            <h4 class="font-bold text-navy text-xs mb-0.5">AIDA Model</h4>
+                            <p class="text-slate-500 text-[10px] leading-tight">วิเคราะห์เส้นทางการตัดสินใจซื้อของลูกค้า</p>
+                        </div>
+                        <div onclick="selectFramework('4p')" id="fw-4p" class="bg-white rounded-xl p-3 border border-slate-200 text-center shadow-sm cursor-pointer hover:border-gold transition-all border-2">
+                            <h4 class="font-bold text-navy text-xs mb-0.5">4Ps Marketing</h4>
+                            <p class="text-slate-500 text-[10px] leading-tight">วิเคราะห์สินค้า ราคา ช่องทาง โปรโมชั่น</p>
+                        </div>
+                        <div onclick="selectFramework('pestel')" id="fw-pestel" class="bg-white rounded-xl p-3 border border-slate-200 text-center shadow-sm cursor-pointer hover:border-gold transition-all border-2">
+                            <h4 class="font-bold text-navy text-xs mb-0.5">PESTEL Analysis</h4>
+                            <p class="text-slate-500 text-[10px] leading-tight">วิเคราะห์ปัจจัยภายนอกที่กระทบธุรกิจ</p>
+                        </div>
+                        <div onclick="selectFramework('onepage')" id="fw-onepage" class="bg-white rounded-xl p-3 border border-slate-200 text-center shadow-sm cursor-pointer hover:border-gold transition-all border-2">
+                            <h4 class="font-bold text-navy text-xs mb-0.5">One Page</h4>
+                            <p class="text-slate-500 text-[10px] leading-tight">สรุปภาพรวมข้อมูลทั้งหมดในหน้าเดียว</p>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center text-xs text-slate-400 border-t border-slate-200/60 pt-4">
+                        <span>OCEAN LIFE</span>
+                        <span>สไลด์ 6 / 6</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Presenter Navigation -->
+            <div class="bg-slate-50 border-t border-slate-200 px-6 py-4 flex justify-between items-center select-none z-10">
+                <button onclick="prevSlide()" class="bg-navy hover:bg-navy-light text-white font-bold py-2 px-4 rounded-lg shadow-sm transition-all text-xs md:text-sm flex items-center gap-2">
+                    <i class="fa-solid fa-arrow-left"></i> ย้อนกลับ
+                </button>
+                
+                <div class="flex gap-1.5 overflow-x-auto max-w-[200px] md:max-w-[400px]">
+                    <button onclick="goToSlide(1)" id="p-indicator-1" class="w-8 h-8 rounded-full font-bold text-xs bg-gold text-white flex items-center justify-center transition-all shadow-md">1</button>
+                    <button onclick="goToSlide(2)" id="p-indicator-2" class="w-8 h-8 rounded-full font-bold text-xs bg-slate-200 text-slate-500 hover:bg-slate-300 flex items-center justify-center transition-all">2</button>
+                    <button onclick="goToSlide(3)" id="p-indicator-3" class="w-8 h-8 rounded-full font-bold text-xs bg-slate-200 text-slate-500 hover:bg-slate-300 flex items-center justify-center transition-all">3</button>
+                    <button onclick="goToSlide(4)" id="p-indicator-4" class="w-8 h-8 rounded-full font-bold text-xs bg-slate-200 text-slate-500 hover:bg-slate-300 flex items-center justify-center transition-all">4</button>
+                    <button onclick="goToSlide(5)" id="p-indicator-5" class="w-8 h-8 rounded-full font-bold text-xs bg-slate-200 text-slate-500 hover:bg-slate-300 flex items-center justify-center transition-all">5</button>
+                    <button onclick="goToSlide(6)" id="p-indicator-6" class="w-8 h-8 rounded-full font-bold text-xs bg-slate-200 text-slate-500 hover:bg-slate-300 flex items-center justify-center transition-all">6</button>
+                </div>
+
+                <button onclick="nextSlide()" class="bg-navy hover:bg-navy-light text-white font-bold py-2 px-4 rounded-lg shadow-sm transition-all text-xs md:text-sm flex items-center gap-2">
+                    ถัดไป <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+        </div>
+
+        <!-- Right Side: Prompt Lab (Expanded for Learners) -->
+        <div class="w-full xl:w-[420px] flex flex-col gap-6 z-10">
+            <div class="bg-white rounded-2xl shadow-xl p-6 border border-slate-200 flex flex-col gap-4 flex-grow h-full">
+                <div class="flex justify-between items-center border-b border-slate-100 pb-3">
+                    <h3 class="font-bold text-navy text-sm md:text-base"><i class="fa-solid fa-terminal text-gold mr-2"></i>PROMPT COPY BOX</h3>
+                    <span class="bg-emerald-100 text-emerald-800 text-[10px] md:text-xs px-3 py-1 rounded font-bold">PROMPT LAB</span>
+                </div>
+                
+                <div class="flex-grow flex flex-col bg-slate-50 p-4 rounded-xl border border-slate-200 relative">
+                    <p class="font-bold text-navy mb-2" id="prompt-label">Prompt ปัจจุบัน:</p>
+                    <div class="flex-grow overflow-y-auto custom-scrollbar">
+                        <code id="prompt-code" class="block font-mono text-sm leading-relaxed text-slate-700 whitespace-pre-wrap select-all"></code>
+                    </div>
+                </div>
+                
+                <button onclick="copyPromptCode()" class="w-full bg-slate-800 hover:bg-slate-700 text-white font-bold py-3.5 rounded-xl text-sm transition-all shadow-md flex justify-center items-center gap-2">
+                    <i class="fa-regular fa-copy"></i> คัดลอกคำสั่งเพื่อลองใช้งาน
+                </button>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="bg-slate-800 text-slate-400 py-3.5 text-center text-[11px] border-t border-slate-700 z-10">
+        <p>© 2026 OCEAN LIFE</p>
+    </footer>
+
+    <div id="toast-notification" class="fixed bottom-6 right-6 bg-navy text-white px-5 py-3 rounded-lg shadow-2xl transform translate-y-24 opacity-0 transition-all duration-300 z-50 flex items-center gap-3 border border-gold/30">
+        <i class="fa-solid fa-circle-check text-gold text-lg"></i>
+        <span id="toast-message" class="text-sm font-bold">Copied!</span>
+    </div>
+
+    <script>
+        let activeSlide = 1;
+
+        const globalFrameworkPrompts = {
+            'swot': `"จงสวมบทบาทเป็นผู้เชี่ยวชาญวิเคราะห์พอร์ตประกันชีวิต โปรดใช้ข้อมูลจากไฟล์ที่แนบมานี้ เพื่อสกัดวิเคราะห์จัดเรียงตามโครงสร้าง SWOT Analysis (Strengths, Weaknesses, Opportunities, Threats) ภายในหน้าเดียว"`,
+            '5w1h': `"จงสวมบทบาทเป็นผู้เชี่ยวชาญวิเคราะห์พอร์ตประกันชีวิต โปรดใช้ข้อมูลจากไฟล์ที่แนบมานี้ เพื่อแปลงผลลัพธ์เป็นโครงสร้าง 5W1H (Who, What, Where, When, Why, How) เพื่อสรุปวิกฤตพอร์ตอย่างกระชับ"`,
+            'bcg': `"จงสวมบทบาทเป็นผู้เชี่ยวชาญวิเคราะห์พอร์ตประกันชีวิต โปรดใช้ข้อมูลจากไฟล์ที่แนบมานี้ เพื่อคัดแยกกลุ่มผลิตภัณฑ์จัดหมวดหมู่ตามหลัก BCG Matrix (Star, Cash Cow, Question Mark, Dog)"`,
+            'bmc': `"จงสวมบทบาทเป็นผู้เชี่ยวชาญวิเคราะห์พอร์ตประกันชีวิต โปรดใช้ข้อมูลจากไฟล์ที่แนบมานี้ เพื่อแปลงผลลัพธ์พอร์ตงานขายให้อยู่ในกรอบ Business Model Canvas (BMC) 9 ช่องธุรกิจ"`,
+            'aida': `"จงสวมบทบาทเป็นผู้เชี่ยวชาญวิเคราะห์พอร์ตประกันชีวิต โปรดใช้ข้อมูลจากไฟล์ที่แนบมานี้ เพื่อวิเคราะห์กระบวนการตัดสินใจของลูกค้าตามหลัก AIDA Model (Awareness, Interest, Desire, Action)"`,
+            '4p': `"จงสวมบทบาทเป็นผู้เชี่ยวชาญวิเคราะห์พอร์ตประกันชีวิต โปรดใช้ข้อมูลจากไฟล์ที่แนบมานี้ เพื่อสกัดข้อมูลและจัดกลุ่มตามหลัก 4Ps Marketing Mix (Product, Price, Place, Promotion)"`,
+            'pestel': `"จงสวมบทบาทเป็นผู้เชี่ยวชาญวิเคราะห์พอร์ตประกันชีวิต โปรดใช้ข้อมูลจากไฟล์ที่แนบมานี้ เพื่อวิเคราะห์ปัจจัยแวดล้อมที่มีผลกระทบตามหลัก PESTEL Analysis"`,
+            'onepage': `"จงสวมบทบาทเป็นผู้เชี่ยวชาญวิเคราะห์พอร์ตประกันชีวิต โปรดใช้ข้อมูลจากไฟล์ที่แนบมานี้ เพื่อสรุปองค์ประกอบสำคัญออกมาในรูปแบบ Executive One Page Summary เสนอผู้บริหาร"`
+        };
+
+        const globalPrompts = {
+            1: `"จงสลัดน้ำคัดเนื้อออกจากบทความพอร์ตโฟลิโอกรมธรรม์ประกันชีวิต"`,
+            2: `"จงสรุปตารางจากลิงก์ Google Sheets แบ่งเป็น 3 ระยะ: Headline, Key Points, และ Details ภายในหนึ่งคำสั่งเดียว"`,
+            3: `"โครงสร้างคำสั่งสากล 5 ส่วนประกอบ: Role + Context + Source Data + Constraint + Output Format"`,
+            4: ``, // Placeholder for dynamic builder
+            5: ``, // Placeholder for Persona
+            6: ``  // Placeholder for Frameworks
+        };
+
+        const globalPromptLabels = {
+            1: "Prompt เริ่มต้นโมดูล:",
+            2: "Prompt สรุปแบบ 3-in-1 Spectrum:",
+            3: "สูตรคำสั่งสากล 5 องค์ประกอบ:",
+            4: "Prompt จากเครื่องมือสร้างสด (5 Elements):",
+            5: "Prompt สวมบทบาทผู้เชี่ยวชาญ (Persona):",
+            6: "Prompt แปลงข้อมูลเข้าสู่ Frameworks:"
+        };
+
+        function showNotification(message) {
+            const toast = document.getElementById('toast-notification');
+            document.getElementById('toast-message').textContent = message;
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            setTimeout(() => { toast.classList.add('translate-y-24', 'opacity-0'); }, 2500);
+        }
+
+        function updatePresentationUI() {
+            // Update Slides Visibility (Total 6 Slides)
+            for (let i = 1; i <= 6; i++) {
+                const el = document.getElementById(`m1-slide-${i}`);
+                if (el) {
+                    if (i === activeSlide) {
+                        el.classList.remove('slide-hidden');
+                        el.classList.add('slide-active');
+                    } else {
+                        el.classList.remove('slide-active');
+                        el.classList.add('slide-hidden');
+                    }
+                }
+            }
+
+            // Update Pagination styling
+            for (let i = 1; i <= 6; i++) {
+                const btn = document.getElementById(`p-indicator-${i}`);
+                if (btn) {
+                    if (i === activeSlide) {
+                        btn.className = "w-8 h-8 rounded-full font-bold text-xs bg-gold text-white flex items-center justify-center transition-all shadow-md";
+                    } else {
+                        btn.className = "w-8 h-8 rounded-full font-bold text-xs bg-slate-200 text-slate-500 hover:bg-slate-300 flex items-center justify-center transition-all";
+                    }
+                }
+            }
+
+            // Update Prompt Lab Side Panel
+            const promptLabel = document.getElementById('prompt-label');
+            const promptCode = document.getElementById('prompt-code');
+
+            if (promptLabel) promptLabel.textContent = globalPromptLabels[activeSlide] || "Prompt:";
+            
+            // Dynamic Prompt Routing
+            if (activeSlide === 4) {
+                buildPrompt();
+            } else if (activeSlide === 5) {
+                selectPersonaCard('actuary'); 
+            } else if (activeSlide === 6) {
+                selectFramework('swot'); 
+            } else {
+                if (promptCode) promptCode.textContent = globalPrompts[activeSlide] || "";
+            }
+        }
+
+        function nextSlide() { if (activeSlide < 6) { activeSlide++; updatePresentationUI(); } }
+        function prevSlide() { if (activeSlide > 1) { activeSlide--; updatePresentationUI(); } }
+        function goToSlide(num) { activeSlide = num; updatePresentationUI(); }
+
+        function buildPrompt() {
+            const role = document.getElementById('pb-role').value;
+            const context = document.getElementById('pb-context').value;
+            const source = document.getElementById('pb-source').value;
+            const constraint = document.getElementById('pb-constraint').value;
+            const output = document.getElementById('pb-output').value;
+
+            const builtText = `"จงสวมบทบาทเป็น [${role}] \n\nบริบทเป้าหมายธุรกิจของ OCEAN LIFE:\nโปรดช่วย [${context}] \n\nแหล่งข้อมูลอ้างอิงนำเข้า (Source Data):\nประมวลผลข้อมูลสถิติจริงจาก [${source}] \n\nข้อจำกัดคุมพฤติกรรม AI (Constraint):\n[${constraint}] \n\nรูปแบบการส่งมอบผลลัพธ์สุดท้าย (Output Format):\nสรุปเนื้อหาจัดวางเลย์เอาต์ให้อยู่ในรูปแบบ [${output}]"`;
+            
+            const generatedCodeEl = document.getElementById('pb-generated-code');
+            const promptCodeEl = document.getElementById('prompt-code');
+
+            if (generatedCodeEl) generatedCodeEl.textContent = builtText;
+            if (activeSlide === 4 && promptCodeEl) promptCodeEl.textContent = builtText;
+        }
+
+        function selectPersonaCard(type) {
+            const types = ['actuary', 'uw', 'claims', 'agency', 'retention', 'cmo', 'cfo', 'custom'];
+            types.forEach(t => {
+                const box = document.getElementById(`pcard-${t}`);
+                const insight = document.getElementById(`pcard-${t}-insight`);
+                
+                if (insight) insight.classList.add('hidden');
+                if (t === 'custom') { 
+                    if(box) box.className = "bg-slate-100 border-2 border-dashed border-slate-300 rounded-xl p-2.5 cursor-pointer transition-all hover:bg-slate-50 hover:border-gold h-full flex flex-col justify-center items-center"; 
+                } else { 
+                    if(box) box.className = "bg-white border-t-4 border-slate-300 rounded-xl p-3 cursor-pointer transition-all hover:shadow-md h-full flex flex-col"; 
+                }
+            });
+
+            const activeBox = document.getElementById(`pcard-${type}`);
+            const activeInsight = document.getElementById(`pcard-${type}-insight`);
+            const promptCodeEl = document.getElementById('prompt-code');
+
+            if (activeInsight) activeInsight.classList.remove('hidden');
+
+            const activeColors = {
+                'actuary': 'border-sky-500 bg-sky-50/40 scale-[1.02]',
+                'uw': 'border-amber-500 bg-amber-50/40 scale-[1.02]',
+                'claims': 'border-rose-500 bg-rose-50/40 scale-[1.02]',
+                'agency': 'border-purple-500 bg-purple-50/40 scale-[1.02]',
+                'retention': 'border-teal-500 bg-teal-50/40 scale-[1.02]',
+                'cmo': 'border-emerald-500 bg-emerald-50/40 scale-[1.02]',
+                'cfo': 'border-indigo-500 bg-indigo-50/40 scale-[1.02]'
+            };
+
+            if (type === 'custom') {
+                if(activeBox) activeBox.className = "bg-gold/10 border-2 border-solid border-gold rounded-xl p-2.5 cursor-pointer transition-all scale-[1.02] h-full flex flex-col justify-center items-center";
+                let customInput = document.getElementById('custom-role-input');
+                let customFocus = document.getElementById('custom-focus-input');
+                let customVal = customInput ? customInput.value : "";
+                let focusVal = customFocus ? customFocus.value : "";
+                if(!customVal) customVal = "ผู้เชี่ยวชาญ";
+                if(!focusVal) focusVal = "พอร์ตข้อมูล";
+                
+                if (activeSlide === 5 && promptCodeEl) {
+                    promptCodeEl.textContent = `"จงสวมบทบาทเป็น ${customVal} ประกันชีวิต แล้วทําการสกัดกลั่นกรองวิเคราะห์ Insights จากไฟล์ข้อมูลที่แนบมา โดยโฟกัสที่ประเด็น: ${focusVal}"`;
+                }
+            } else {
+                if(activeBox) activeBox.className = `border-2 rounded-xl p-3 cursor-pointer transition-all h-full flex flex-col ${activeColors[type]}`;
+                if (activeSlide === 5 && promptCodeEl) {
+                    promptCodeEl.textContent = `"จงสวมบทบาทเป็น ${type.toUpperCase()} ประกันชีวิต แล้วทําการสกัดกลั่นกรองวิเคราะห์ Insights จากไฟล์ข้อมูลพอร์ตที่แนบมา ตามมุมมองของคุณ"`;
+                }
+            }
+        }
+
+        function updateCustomInsight() {
+            selectPersonaCard('custom');
+        }
+
+        function selectFramework(fwType) {
+            const fws = ['swot', '5w1h', 'bcg', 'bmc', 'aida', '4p', 'pestel', 'onepage'];
+            fws.forEach(f => {
+                const box = document.getElementById(`fw-${f}`);
+                if(box) box.className = "bg-white rounded-xl p-3 border border-slate-200 text-center shadow-sm cursor-pointer hover:border-gold transition-all border-2";
+            });
+
+            const activeBox = document.getElementById(`fw-${fwType}`);
+            if (activeBox) activeBox.className = "bg-gold/5 rounded-xl p-3 border-2 border-solid border-gold text-center shadow-sm cursor-pointer transition-all";
+            
+            const promptCodeEl = document.getElementById('prompt-code');
+            if (activeSlide === 6 && promptCodeEl) {
+                promptCodeEl.textContent = globalFrameworkPrompts[fwType] || "";
+            }
+        }
+
+        function copyPrompt(elementId) {
+            const copyText = document.getElementById(elementId);
+            if(!copyText) return;
+            let textToCopy = (copyText.tagName === 'TEXTAREA' || copyText.tagName === 'INPUT') ? copyText.value : copyText.innerText;
+            executeCopy(textToCopy, "คัดลอกคำสั่งเรียบร้อยแล้วค่ะ!");
+        }
+
+        function copyPromptCode() {
+            const promptEl = document.getElementById('prompt-code');
+            if(promptEl) executeCopy(promptEl.innerText, "คัดลอกชุดคำสั่งแล็บปฏิบัติเรียบร้อยแล้วค่า!");
+        }
+
+        function executeCopy(text, successMessage) {
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            document.body.appendChild(textarea);
+            textarea.select();
+            try { document.execCommand('copy'); showNotification(successMessage); } 
+            catch (err) { console.error('Copy failed', err); }
+            document.body.removeChild(textarea);
+        }
+
+        // Initialize state on load
+        window.onload = function() { 
+            updatePresentationUI(); 
+        };
+    </script>
+</body>
+</html>
